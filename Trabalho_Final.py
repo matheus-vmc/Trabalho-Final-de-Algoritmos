@@ -127,7 +127,7 @@ def excluir_task(list_task):
     for i in list_task:
         if codigo == i.id:
             list_task.remove(i)
-            print("Tarefa excluída!")
+            print("Tarefa excluída comn sucesso!")
             break
     else:
         print("Tarefa não encontrada")
