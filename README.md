@@ -7,3 +7,6 @@ Um programa em Python que permite os usuários criar, visualizar e marcar como c
 - Concluir Tarefas:
 - Reabrir Tarefa:
 - Editar Tarefas:
+- Visualizar Tarefas Ativas:
+- Excluir Tarefas:
+- Relatório Estatísticos:
